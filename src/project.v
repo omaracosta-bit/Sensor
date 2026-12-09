@@ -7,8 +7,8 @@
 
 // ============================================================================
 // TOP TINY TAPEOUT
-// Sistema de temperatura: sensor I2C (Equipo 1) -> chip c2f + bin2bcd (Equipo 2)
-// -> display multiplexado de 3 digitos (Equipo 3).
+// Sistema de temperatura: sensor I2C -> chip c2f + bin2bcd
+// -> display multiplexado de 3 digitos.
 //
 // Pines:
 //   uo_out[6:0] = segmentos CA..CG (activos en bajo)
